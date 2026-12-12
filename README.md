@@ -1,29 +1,21 @@
-# 🎓 Courses & Certifications
+# Certifications and Courses
 
-Welcome to my professional development portfolio.
+Professional courses, training, and certificates in Information Technology, as part of my studies in Systems Analysis and Development at Estácio de Sá.
 
-I am a Systems Analysis and Development student at Estácio de Sá, Brazil, continuously developing my knowledge and technical skills.
+## Certifications
 
-## 💻 Programming and Technology
+| Certification | Institution | Date |
+|---|---|---|
+| Introduction to Cybersecurity | Cisco Networking Academy | Dec 2026 |
+| SCRUM: Managing Software Projects with Agility (40h) | Instituto Federal do Rio Grande do Sul (IFRS) | Dec 2026 |
+| Microsoft Excel 2016 – Advanced (30h) | Escola Virtual | Oct 2026 |
+| Build a Simple Website with HTML, CSS and JavaScript | Escola Virtual | Sep 2026 |
+| Python Programming – Basic (18h) | Escola Virtual | Sep 2026 |
 
-- Python Programming – Basic Level
-- Scrum: Managing Software Projects with Agility
-- Programming Logic Fundamentals
+## Currently studying
 
-## 📊 Office and Business Skills
-
-- Microsoft Excel 2016 – Advanced Level
-- Business Communication
-
-## 🌎 Languages
-
-- Portuguese – Native
-- English – Basic
-
-## 🎯 Career Development
-
-My goal is to continuously improve my technical skills and build a career in Information Technology and Software Development.
+- The Cybersecurity Landscape — Cisco Networking Academy
+- Administrando Banco de Dados — Escola Virtual da Fundação Bradesco (until Jan 2027)
 
 ---
-
 *This repository will be updated as I complete new courses and certifications.*
